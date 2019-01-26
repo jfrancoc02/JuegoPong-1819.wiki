@@ -1,4 +1,4 @@
-<p>Después de haber completado el buscaminas los pasos que he seguido para crear el ejecutable de este son: </p>
+<p>Después de haber completado el Pong los pasos que he seguido para crear el ejecutable de este son: </p>
 <ol>
 <li>Click derecho en mi proyecto y refresco. (Con esto me aseguro de que el código está al día y actualizado).</li>
 <li>Click derecho de nuevo en mi proyecto y selecciono la opción exportar.</li>
