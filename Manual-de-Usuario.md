@@ -5,3 +5,4 @@
 <p>El objetivo consiste en conseguir 7 puntos.<p>
 <img src="https://github.com/jfrancoc02/JuegoPong-1819/blob/master/PongClase/Imagenes/puntuacion.PNG?raw=true" />
 <p>Estos puntos se obtienen cuando el jugador adversario falla al devolver la pelota, es decir cuando la posición de la pelota es mayor que la ventana o menor que esta, en definitiva cuando supera los límites de la ventana.<p>
+<img src="https://github.com/jfrancoc02/JuegoPong-1819/blob/master/PongClase/Imagenes/ejemploWin.PNG?raw=true" />
