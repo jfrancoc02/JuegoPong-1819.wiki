@@ -5,6 +5,6 @@
 <h3>Contenidos de la Wiki del<br>Pong:</h3>
 <ul>
 <li><p><a href = "https://github.com/jfrancoc02/JuegoPong-1819/wiki/Manual-de-Usuario" a>Manual de usuario.</p></li>
-<li><p><a href = "https://github.com/jfrancoc02/Pong-1819/wiki/Mejoras-propuestas." a>Mejoras propuestas.</p></li>
+<li><p><a href = "https://github.com/jfrancoc02/JuegoPong-1819/wiki/Mejoras-propuestas" a>Mejoras propuestas.</p></li>
 <li><p><a href = "https://github.com/jfrancoc02" a>Página web del autor</p></li>
 </ul>
